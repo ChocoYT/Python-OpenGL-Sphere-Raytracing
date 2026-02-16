@@ -1,0 +1,13 @@
+# Python Files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual Environments
+.venv
+
+# Editor Files
+.vscode

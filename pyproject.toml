@@ -1,0 +1,15 @@
+[project]
+name = "sphere-raytracing"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "glfw>=2.10.0",
+    "imageio[opencv]>=2.37.2",
+    "numpy>=2.4.2",
+    "opencv-python>=4.13.0.92",
+    "pyglm>=2.8.3",
+    "pyopengl>=3.1.10",
+    "pyopengl-accelerate>=3.1.10",
+]
